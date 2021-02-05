@@ -3,7 +3,7 @@ Moviebox pro is a free content cataloguer with searchable video files for Androi
 The app boasts a huge selection of content that is taken from open sources: Filmix, Rezka, 123movies. In the settings, you can set the default source so that you don't have to select it every time.
 Almost all movies or TV series have a description, year of release, trailer, rating, duration, and actors. You can filter by country of origin, genre, and year of release. There is a "My Bookmarks" section where you can add your favorite movies. You can also attach a movie/TV series/cartoon shortcut to your desktop.
 
-[MovieBox Pro apk app](https://pipsli.net/en/android-apps/multimedia/129-moviebox-pro.html) has a multi-functional interface that is very easy to use. There is a dark and light theme design. The app is equipped with text and voice search.
+[MovieBox Pro app apk](https://pipsli.net/en/android-apps/multimedia/129-moviebox-pro.html) has a multi-functional interface that is very easy to use. There is a dark and light theme design. The app is equipped with text and voice search.
 
 Important! The Moviebox pro program is free, but it has ads! If you want to watch the video without restrictions, you can donate a certain amount to the development of the application and thus disable advertising (except for the one embedded in the video itself).
 
