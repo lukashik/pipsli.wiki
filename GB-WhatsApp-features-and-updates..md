@@ -6,7 +6,9 @@ Many developers of instant messengers and social network clients ignore the wish
 We will not talk in detail about standard tools - these are correspondence, voice communication, chats, file exchange, and the like. But you can dwell on the distinctive features of GBWhatsApp in more detail:
 
 • New privacy features. You can hide your presence on the network, turn off check marks for reading or receiving messages, hide your own statuses and icons. You also get access to read deleted messages and other people's statuses (even those that are hidden by privacy settings).
+
 • Additional file sharing capabilities. You can freely download photos, videos, statuses, icons to the phone memory. The maximum size of data sent has been increased to 100 MB. The function of showing geolocation to the interlocutor in the chat has been added.
+
 • Advanced customization of the interface. A library of more than 1000 design themes has been added to the settings, a unique editor has been introduced to create your own styles. Now you can add custom icons, background images, fonts. The finished theme can be zipped and sent to a friend as a single file.
 
 ### Advantages and Disadvantages of GBWhatsApp
